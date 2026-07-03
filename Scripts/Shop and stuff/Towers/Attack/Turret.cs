@@ -53,8 +53,7 @@ public partial class Turret : TowersScript
 			{
 				target = null;
 			}
-
-			if (canFire)
+			else if (canFire)
 			{
 				target.TakeDamage(damage);
 				canFire = false;

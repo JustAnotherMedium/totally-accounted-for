@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://5bsxessqhwxb"]
+
+[ext_resource type="PackedScene" uid="uid://dsp42o1w8p3pw" path="res://Scenes/Camera/main_camera_movement.tscn" id="1_ygoey"]
+[ext_resource type="PackedScene" uid="uid://cgl3kg53qwdxp" path="res://Scenes/Ball Portals/spawner_portal.tscn" id="2_twv5b"]
+[ext_resource type="PackedScene" uid="uid://c8jq5c2qnk5e1" path="res://Scenes/Ball Portals/despawner_portal.tscn" id="3_su85g"]
+[ext_resource type="PackedScene" uid="uid://dp8yp7e61wyx7" path="res://Scenes/Shop and stuff/ui.tscn" id="4_harbh"]
+[ext_resource type="PackedScene" uid="uid://dwreyac8w4k0e" path="res://Scenes/Shop and stuff/editor.tscn" id="5_mmaiu"]
+
+[node name="Jumps" type="Node2D" unique_id=1682735228]
+
+[node name="Main Camera Movement" parent="." unique_id=1970036365 instance=ExtResource("1_ygoey")]
+
+[node name="Level" type="StaticBody2D" parent="." unique_id=1310157153]
+
+[node name="Map" type="Polygon2D" parent="Level" unique_id=1641436406]
+color = Color(0.75, 0.75, 0.75, 1)
+polygon = PackedVector2Array(-1478, -1616, -1454, -1016, -1378, -384, -1323, -248, -1257, -187, -1171, -157, -1116, -182, -1141, -66, -1136, 118, -1141, 307, -1076, 415, -976, 537, -785, 530, -523, 477, -362, 221, -324, 337, -269, 421, -200, 534, -85, 656, 94, 741, 296, 828, 384, 819, 301, 902, -272, 1065, -244, 1205, -148, 1316, 18, 1350, 89, 1336, 124, 1253, 904, 1266, 934, 1367, 1026, 1479, 1130, 1567, 1305, 1651, 1460, 1784, 1660, 1860, 1961, 2018, 2179, 1963, 2353, 1808, 2394, 1586, 2360, 1398, 2246, 1189, 2071, 1001, 1896, 698, 1681, 456, 1338, 147, 1089, -62, 974, -297, 941, -546, 974, -694, 1069, -775, 1196, -842, 1297, -1031, 1217, -1246, 1048, -1421, 752, -1549, 456, -1455, 281, -1333, 73, -1488, -95, -1603, -290, -1650, -506, -1677, -728, -1730, -896, -1885, -1018, -2234, -1222, -2312, -1489, -2386, -1603, -2367, -1745, -2295, -1824, -2216, -1866, -2082, -1841, -1924, -1644, -1857, -1489, -1801, -1478, -1616, -2787, -1761, -2852, -3733, 3421, -3516, 3379, 2482, -3097, 2062, -2830, -1769)
+
+[node name="map collider" type="CollisionPolygon2D" parent="Level" unique_id=941603067]
+visible = false
+polygon = PackedVector2Array(-1478, -1616, -1454, -1016, -1378, -384, -1323, -248, -1257, -187, -1171, -157, -1116, -182, -1141, -66, -1136, 118, -1141, 307, -1076, 415, -976, 537, -785, 530, -523, 477, -362, 221, -324, 337, -269, 421, -200, 534, -85, 656, 94, 741, 296, 828, 384, 819, 301, 902, -272, 1065, -244, 1205, -148, 1316, 18, 1350, 89, 1336, 124, 1253, 904, 1266, 934, 1367, 1026, 1479, 1130, 1567, 1305, 1651, 1460, 1784, 1660, 1860, 1961, 2018, 2179, 1963, 2353, 1808, 2394, 1586, 2360, 1398, 2246, 1189, 2071, 1001, 1896, 698, 1681, 456, 1338, 147, 1089, -62, 974, -297, 941, -546, 974, -694, 1069, -775, 1196, -842, 1297, -1031, 1217, -1246, 1048, -1421, 752, -1549, 456, -1455, 281, -1333, 73, -1488, -95, -1603, -290, -1650, -506, -1677, -728, -1730, -896, -1885, -1018, -2234, -1222, -2312, -1489, -2386, -1603, -2367, -1745, -2295, -1824, -2216, -1866, -2082, -1841, -1924, -1644, -1857, -1489, -1801, -1478, -1616, -2787, -1761, -2852, -3733, 3421, -3516, 3379, 2482, -3097, 2062, -2830, -1769)
+
+[node name="Spawner Portal" parent="." unique_id=1955785797 instance=ExtResource("2_twv5b")]
+position = Vector2(-1418, -2044)
+
+[node name="Despawner Portal" parent="." unique_id=1478079035 instance=ExtResource("3_su85g")]
+position = Vector2(1340, 1729)
+
+[node name="UI" parent="." unique_id=1900290242 instance=ExtResource("4_harbh")]
+
+[node name="Editor" parent="." unique_id=972387010 instance=ExtResource("5_mmaiu")]

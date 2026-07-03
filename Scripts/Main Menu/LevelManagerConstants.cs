@@ -9,7 +9,8 @@ public partial class LevelManagerConstants : Node
 
     public string[] names =
     {
-        "Test",
-        "Test2"
+        "Roots",
+        "Stairs",
+        "Jumps"
     };
 }
