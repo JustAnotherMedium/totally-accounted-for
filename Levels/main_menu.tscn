@@ -360,9 +360,10 @@ polygon = PackedVector2Array(-984, 553, -898, 581, -815, 1057, -963, 1047)
 [node name="Polygon2D4" type="Polygon2D" parent="Exit Button/Drawing" unique_id=1029814175]
 polygon = PackedVector2Array(-811, 612, -542, 667, -497, 746, -611, 722, -414, 1043, -611, 1050, -687, 1009, -694, 740, -798, 705)
 
-[node name="Level Select UI" type="CanvasLayer" parent="." unique_id=620835409 node_paths=PackedStringArray("name")]
+[node name="Level Select UI" type="CanvasLayer" parent="." unique_id=620835409 node_paths=PackedStringArray("name", "icon")]
 script = ExtResource("15_7b3dh")
 name = NodePath("Level Select/PanelContainer/CenterContainer/Name")
+icon = NodePath("Level Select/TextureRect")
 
 [node name="Level Select" type="Control" parent="Level Select UI" unique_id=1433369558]
 layout_mode = 3
@@ -448,6 +449,7 @@ offset_bottom = 64.0
 grow_horizontal = 2
 grow_vertical = 2
 texture = ExtResource("15_2eu7b")
+expand_mode = 1
 stretch_mode = 5
 
 [node name="Play" type="Button" parent="Level Select UI/Level Select" unique_id=1052344260]

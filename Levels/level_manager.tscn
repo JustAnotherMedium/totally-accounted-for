@@ -6,6 +6,9 @@
 [ext_resource type="PackedScene" uid="uid://y20gv02jphe6" path="res://Levels/main_menu.tscn" id="3_h50aq"]
 [ext_resource type="PackedScene" uid="uid://dbxi8e4cfw6rn" path="res://Levels/stairs_level.tscn" id="4_5sqwt"]
 [ext_resource type="PackedScene" uid="uid://5bsxessqhwxb" path="res://Levels/jumps_level.tscn" id="5_vi74x"]
+[ext_resource type="Texture2D" uid="uid://cq2kf4wj2b4e0" path="res://Sprites/Roots.png" id="6_5p537"]
+[ext_resource type="Texture2D" uid="uid://cjotqq53pxh21" path="res://Sprites/Stairs.png" id="7_q1pnx"]
+[ext_resource type="Texture2D" uid="uid://dvwsgrf8pgnyc" path="res://Sprites/Jumps.png" id="8_dd3nf"]
 
 [node name="Level Manager" type="Node" unique_id=2054733951 node_paths=PackedStringArray("mainMenu", "constants")]
 script = ExtResource("1_ymvf2")
@@ -15,5 +18,6 @@ constants = NodePath("Constants")
 [node name="Constants" type="Node" parent="." unique_id=764447114]
 script = ExtResource("2_5eh31")
 levels = Array[PackedScene]([ExtResource("3_g2g4v"), ExtResource("4_5sqwt"), ExtResource("5_vi74x")])
+icons = Array[Texture2D]([ExtResource("6_5p537"), ExtResource("7_q1pnx"), ExtResource("8_dd3nf")])
 
 [node name="Main Menu" parent="." unique_id=271398071 instance=ExtResource("3_h50aq")]
